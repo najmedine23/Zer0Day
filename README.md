@@ -66,8 +66,7 @@ Answer:
 | `train_zer0day.py` | Cleaned training script (LoRA + Unsloth, multi-GPU with `torchrun`) |
 | `inference_example.py` | Minimal example: load base + adapter and ask a question |
 | `chat_demo.py` | Small Gradio chat page with a "trained vs baby" switch |
-| `model_card/README.md` | The model card for the Hugging Face page |
-| `results/` | Loss curve and exam chart |
+| `loss_chart.png`, `exam_chart.png` | Loss curve and exam chart |
 
 The **dataset is not included**. You need your own pre-tokenized 2,048-token blocks (see the header of `train_zer0day.py` for the expected format).
 
